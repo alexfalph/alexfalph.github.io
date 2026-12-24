@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑8社区_台球俱乐部交流平台_黑8玩家同城约球去处</title>
+<meta name="description" content="黑8社区是面向台球爱好者的交流平台，提供球房资讯、约球组局、技术分享与赛事播报，助你在黑8社区认识同城球友。">
+<meta name="keywords" content="黑8社区,台球俱乐部,黑8玩家,同城约球,斯诺克,美式黑八">
+<meta name="author" content="黑8社区">
+<link rel="canonical" href="https://www.hei8shequ.cn/">
+<meta property="og:title" content="黑8社区_台球俱乐部交流平台_黑8玩家同城约球去处">
+<meta property="og:description" content="黑8社区汇聚同城球房、约球组局、技术教程与赛事资讯，台球爱好者的日常交流阵地。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "黑8社区",
+  "url": "https://www.hei8shequ.cn/",
+  "description": "黑8社区是面向台球爱好者的交流平台，覆盖球房推荐、约球组局、技术分享与赛事播报。",
+  "foundingDate": "2019-05-18",
+  "areaServed": "中国",
+  "knowsAbout": ["台球", "美式黑八", "斯诺克", "约球组局", "球房推荐"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黑8社区",
+  "url": "https://www.hei8shequ.cn/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hei8shequ.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --green-900:#08321f;
+  --green-700:#0f4a2d;
+  --green-500:#17734a;
+  --green-300:#3fa877;
+  --amber:#e2a13a;
+  --amber-soft:#f6e2bd;
+  --ink:#13201a;
+  --ink-soft:#3d5148;
+  --line:#d5e2d9;
+  --paper:#f2f6f3;
+  --card:#ffffff;
+  --shadow:0 10px 28px rgba(8,50,31,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green-700);text-decoration:none}
+a:hover,a:focus-visible{color:var(--amber);text-decoration:underline}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green-900);color:#fff;padding:.7rem 1.1rem;z-index:99}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(242,246,243,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--green-900)}
+.logo .ball{
+  width:2rem;height:2rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 28%,#3b6b52,#0a2016 70%);
+  color:#fff;font-size:.85rem;display:grid;place-items:center;flex:none;
+  box-shadow:inset 0 0 0 3px #fff,0 2px 6px rgba(0,0,0,.3);
+}
+.nav-toggle{
+  display:none;background:var(--green-700);color:#fff;border:0;border-radius:10px;
+  font-size:1.15rem;padding:.45rem .8rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;font-weight:600;
+  color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--green-700);color:#fff;text-decoration:none}
+/* hero */
+.hero{
+  position:relative;color:#eaf5ee;overflow:hidden;
+  background:linear-gradient(120deg,var(--green-900) 0%,var(--green-700) 55%,#14603c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(226,161,58,.28),transparent 46%),
+             radial-gradient(circle at 12% 88%,rgba(63,168,119,.30),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.8rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lead{font-size:1.05rem;color:#c9e3d4;margin:0 0 1.6rem;max-width:34em}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--amber);color:#1d2b20}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f0b455;transform:translateY(-2px);box-shadow:0 8px 18px rgba(226,161,58,.35);text-decoration:none}
+.btn-ghost{background:transparent;color:#eaf5ee;border-color:rgba(234,245,238,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(234,245,238,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.8rem .9rem}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--amber)}
+.hero-stats span{font-size:.82rem;color:#bfdbc9}
+.hero-figure img{border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.15)}
+/* generic sections */
+section{padding:3.6rem 0}
+.section-title{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--green-900)}
+.section-sub{margin:0 0 2rem;color:var(--ink-soft);max-width:52em}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--green-500);text-transform:uppercase;margin-bottom:.4rem}
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--green-300)}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#dbe8df}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem;color:var(--green-900)}
+.card-body p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:auto;padding-top:.6rem}
+.tag{
+  font-size:.76rem;padding:.2rem .62rem;border-radius:999px;background:#e4f0e9;color:var(--green-700);
+  border:1px solid #cadecf;font-weight:600;
+}
+.tag.amber{background:var(--amber-soft);color:#7a5512;border-color:#eacd9b}
+/* highlights */
+.highlight-strip{background:var(--green-900);color:#dfeee6;padding:1.6rem 0}
+.highlight-strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.highlight-strip strong{display:block;font-size:1.5rem;color:var(--amber)}
+.highlight-strip span{font-size:.85rem;color:#a9c9b8}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{flex:1 1 240px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--green-300);color:var(--green-700)}
+.chip.active{background:var(--green-700);color:#fff;border-color:var(--green-700)}
+.result-note{font-size:.88rem;color:var(--ink-soft);margin:0 0 1rem}
+.empty-msg{padding:2rem;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+/* article list */
+.article-list{display:grid;gap:1.2rem}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  display:grid;grid-template-columns:1fr auto;gap:1rem;transition:box-shadow .2s,transform .2s;
+}
+.article-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article-item h3{margin:.2rem 0 .4rem;font-size:1.08rem;color:var(--green-900)}
+.article-item p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+.article-meta{font-size:.8rem;color:var(--green-500);font-weight:600}
+.article-actions{display:flex;flex-direction:column;gap:.5rem;align-items:flex-end}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:10px;
+  padding:.35rem .7rem;font-size:.83rem;font-weight:600;cursor:pointer;white-space:nowrap;transition:.2s;
+}
+.act:hover{border-color:var(--green-300);color:var(--green-700)}
+.act.liked{background:#ffe9e7;border-color:#f0b3ad;color:#b3402f}
+.act.saved{background:var(--amber-soft);border-color:#e6c288;color:#7a5512}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--green-900);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--green-500);transition:transform .25s}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* aside / CTA */
+.cta-band{
+  background:linear-gradient(120deg,#0d3d26,#1a6a45);color:#e9f4ee;border-radius:18px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;color:#fff;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta-band p{margin:0;color:#c3e0d0;font-size:.96rem}
+/* footer */
+.site-footer{background:var(--green-900);color:#a9c9b8;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#e9f4ee;margin:0 0 .7rem;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#a9c9b8}
+.site-footer a:hover{color:var(--amber)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem}
+/* toast & to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--green-900);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 24px rgba(0,0,0,.3);transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--green-700);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--amber);color:#1d2b20}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(8,32,22,.62);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal-card h3{margin:0 0 .6rem;color:var(--green-900)}
+.modal-card p{font-size:.93rem;color:var(--ink-soft)}
+.modal-card input,.modal-card textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-size:.94rem;font-family:inherit;margin-bottom:.7rem;
+}
+.modal-close{float:right;border:0;background:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft)}
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .highlight-strip .wrap{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.7rem 4%;box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .article-item{grid-template-columns:1fr}
+  .article-actions{flex-direction:row;align-items:center;justify-content:flex-start}
+  section{padding:2.6rem 0}
+  .cta-band{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="黑8社区首页">
+      <span class="ball" aria-hidden="true">8</span>
+      黑8社区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">社区简介</a></li>
+        <li><a href="#rooms">球房地图</a></li>
+        <li><a href="#topics">热门话题</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <p class="eyebrow" style="color:#9fd0b6">台球爱好者的线上球房</p>
+        <h1 id="heroTitle">在<em>黑8社区</em>，把球杆从包里拿出来，找一张桌，也找一群同路人</h1>
+        <p class="lead">黑8社区是一个围绕美式黑八、九球与斯诺克搭建的台球交流平台。这里既有球房的真实体验记录，也有约球组局的实用信息，更有大量球友在实践中沉淀的走位思路与击球细节。无论你是刚学会架杆的新手，还是打了十年仍然在琢磨塞球的熟手，都能在黑8社区找到合适的栏目与话题。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#topics">浏览热门话题</a>
+          <a class="btn btn-ghost" href="#join">申请加入社区</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3.8万</strong><span>注册球友</span></div>
+          <div><strong>1260+</strong><span>同城约球记录</span></div>
+          <div><strong>74个</strong><span>覆盖城市</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="黑8社区球友在灯光下的绿色台呢上练习黑八击球" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <div class="highlight-strip">
+    <div class="wrap">
+      <div><strong>每日更新</strong><span>球房与组局动态</span></div>
+      <div><strong>实名认证</strong><span>约球对象更安心</span></div>
+      <div><strong>分级匹配</strong><span>按水平找对手</span></div>
+      <div><strong>免费开放</strong><span>基础交流不设门槛</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <span class="eyebrow">社区简介</span>
+      <h2 class="section-title" id="aboutTitle">黑8社区在做什么</h2>
+      <p class="section-sub">黑8社区把所有关于台球的零散信息集中到一处：哪里有合适的球桌、哪位球友今晚有空、一杆球为什么打薄了、一场比赛的关键转折在哪一局。</p>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="黑8社区球房推荐栏目展示的台球厅实景，摆放整齐的球桌与球杆架" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>球房真实体验</h3>
+            <p>社区的球房记录由普通球友撰写，关注台呢新旧、灯光均匀度、球袋松紧、休息区与计时方式。相比广告式的介绍，这些细节更接近你真正站到桌前那一刻的感受。</p>
+            <div class="tag-row"><span class="tag">球房推荐</span><span class="tag">台呢细节</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="黑8社区约球组局模块中两位球友对打美式黑八的场面" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>同城约球组局</h3>
+            <p>按城市、时段和技术水平筛选约球帖子，能看到对方常用的球杆、偏好玩法以及是否愿意认真对抗。约球不再依赖零散的群消息，也不必担心水平差距过大。</p>
+            <div class="tag-row"><span class="tag amber">同城约球</span><span class="tag">组局</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="黑8社区技术交流板块中球友观察球路与母球旋转的特写" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>技术交流与方法拆解</h3>
+            <p>从站姿、握杆、出杆节奏，到清台线路规划与安全球的取舍，社区鼓励把动作拆开讲、把失误复盘讲。有人贴出慢动作视频，就有人逐帧指出哪一帧手腕提前转动了。</p>
+            <div class="tag-row"><span class="tag">走位思路</span><span class="tag">安全球</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rooms" aria-labelledby="roomsTitle">
+    <div class="wrap">
+      <span class="eyebrow">球房地图</span>
+      <h2 class="section-title" id="roomsTitle">按玩法筛选你想去的球房</h2>
+      <p class="section-sub">不同玩法对球桌与器材的要求并不相同，下面的筛选会实时在当前列表内匹配结果，方便你按需求缩小范围。</p>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="skip" for="roomSearch">搜索球房</label>
+          <input type="search" id="roomSearch" placeholder="搜索球房名称、城市或特色，例如：静安、九球">
+        </div>
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="black8" type="button">美式黑八</button>
+        <button class="chip" data-filter="snooker" type="button">斯诺克</button>
+        <button class="chip" data-filter="nine" type="button">九球</button>
+        <button class="chip" data-filter="youth" type="button">新手友好</button>
+      </div>
+      <p class="result-note" id="roomCount" role="status" aria-live="polite">当前显示 6 家球房</p>
+
+      <div class="grid grid-3" id="roomGrid">
+        <article class="card" data-tags="black8 youth" data-keywords="静安 美式黑八 星火台球馆">
+          <figure><img src="https://images.unsplash.com/photo-1595435934249-5df7ed86e1c0?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="静安星火台球馆的黑八球桌，台呢平整、灯光覆盖均匀" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>星火台球馆 · 静安</h3>
+            <p>八张美式黑八台，台呢维护到每周更换一次，灯光做了防眩处理。计时清晰，工作日下午人少，适合练球。</p>
+            <div class="tag-row"><span class="tag">美式黑八</span><span class="tag">新手友好</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="snooker" data-keywords="徐汇 斯诺克 长桌俱乐部">
+          <figure><img src="https://images.unsplash.com/photo-1615715757761-3a1a1e7a5c4f?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="徐汇长桌俱乐部的斯诺克大台，长桌延伸至画面深处" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>长桌俱乐部 · 徐汇</h3>
+            <p>两张标准斯诺克大台，球杆可自选，附带记分牌与教练时段预约。周末上午有固定的斯诺克交流局。</p>
+            <div class="tag-row"><span class="tag">斯诺克</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="nine black8" data-keywords="普陀 九球 快击台球吧">
+          <figure><img src="https://images.unsplash.com/photo-1499914485622-a88fac536970?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="普陀快击台球吧的九球桌区域，球摆放成菱形" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>快击台球吧 · 普陀</h3>
+            <p>九球与黑八混合场地，球袋偏紧，适合练准度。夜间开到两点，社区里的夜场约球大多约在这里。</p>
+            <div class="tag-row"><span class="tag">九球</span><span class="tag amber">同城约球</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="youth black8" data-keywords="闵行 新手友好 入门台球空间">
+          <figure><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="闵行入门台球空间内的初学者练习区，球友在学习架杆姿势" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>入门台球空间 · 闵行</h3>
+            <p>设有四张练习台与一面镜子墙，专门为零基础球友准备。前台可以借用入门杆，教练巡场纠正姿势。</p>
+            <div class="tag-row"><span class="tag">新手友好</span><span class="tag">美式黑八</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="snooker nine" data-keywords="浦东 斯诺克 九球 绿台斯诺克会所">
+          <figure><img src="https://images.unsplash.com/photo-1607962837359-5e7e89f86776?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="浦东绿台斯诺克会所内安静的比赛区，观众席与比赛台相对" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>绿台斯诺克会所 · 浦东</h3>
+            <p>比赛级球桌配安静观赛区，定期承办社区积分赛。球杆置放柜和更衣区齐备，适合长时间正式对抗。</p>
+            <div class="tag-row"><span class="tag">斯诺克</span><span class="tag">九球</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="black8 nine youth" data-keywords="长宁 美式黑八 街角台球社">
+          <figure><img src="https://images.unsplash.com/photo-1611095973763-414019e72400?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="长宁街角台球社的社区球桌，球友围坐聊天" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>街角台球社 · 长宁</h3>
+            <p>毗邻地铁的社区球馆，价格透明，可按小时或按局计费。晚上八点后常有球友自发组织的循环赛。</p>
+            <div class="tag-row"><span class="tag">美式黑八</span><span class="tag">九球</span><span class="tag">新手友好</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-msg" id="roomEmpty" hidden>没有找到匹配的球房，试试更换关键词或筛选条件。</p>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <span class="eyebrow">热门话题</span>
+      <h2 class="section-title" id="topicsTitle">黑8社区里正在被讨论的内容</h2>
+      <p class="section-sub">话题来自球友的真实发帖与回复。点一下赞、收藏或复制链接，都会即时反映在页面上。</p>
+
+      <div class="article-list" id="topicList">
+        <article class="article-item">
+          <div>
+            <span class="article-meta">技术复盘 · 2 小时前</span>
+            <h3>黑八开球后母球贴库，为什么我总把下一杆留成难题</h3>
+            <p>开球后母球停在中袋附近，看似位置不错，实际形成的往往是半遮挡角度。社区球友指出，问题不在运气，而在于开球时击点偏下导致分离角失控。调整后几位球友的后续进球率明显提升。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="128">♥ 128</button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div>
+            <span class="article-meta">约球组局 · 5 小时前</span>
+            <h3>普陀夜场三缺一，水平中等偏上，玩法美式黑八抢七</h3>
+            <p>今晚十点开始，已有两位球友确认，希望补一位习惯打进攻、能接受抢七赛制的朋友。场地已预订，费用按台费均摊，社区内可直接留言报名。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="76">♥ 76</button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div>
+            <span class="article-meta">器材讨论 · 昨天</span>
+            <h3>换了一支稍重的前节，走位反而更稳了</h3>
+            <p>有球友分享，自己长期使用轻前节，出杆时总忍不住加力。换成略重前节后，手臂自然放松，母球旋转与线路控制更接近预期。帖子下有不同意见，认为习惯与手感优先于重量本身。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="93">♥ 93</button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="article-item">
+          <div>
+            <span class="article-meta">赛事记录 · 昨天</span>
+            <h3>黑8社区冬季积分赛第 4 轮，决胜局清台靠的是安全球</h3>
+            <p>决胜局双方都主动放慢节奏，第 6 球之后连续四杆对做安全球，最终一方用贴球线路逼出失误。评论区普遍认为，这一局比后面的清台更能说明水平。</p>
+          </div>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="142">♥ 142</button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+            <button class="act copy-btn" type="button">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <span class="eyebrow">社区资讯</span>
+      <h2 class="section-title" id="newsTitle">近期动态与球友点评</h2>
+      <p class="section-sub">黑8社区每周整理平台内的新变化与值得关注的球友观点，内容持续更新。</p>
+      <div class="grid grid-2">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="黑8社区冬季积分赛现场，球友在比赛中俯身瞄准" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>冬季积分赛开放报名，分三个水平组</h3>
+            <p>本轮积分赛将参赛者分为入门、进阶与竞技三个组别，组内循环后按积分排名。组织方表示，分组的意义在于让每场对局都有实际悬念，避免水平差距过大带来的无效消耗。报名入口在社区内长期开放，比赛用球与裁判由场地提供。</p>
+            <div class="tag-row"><span class="tag amber">赛事播报</span><span class="tag">积分赛</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=800&q=70" width="800" height="500" alt="球友在黑8社区线下交流活动中讨论球杆握法" loading="lazy"></figure>
+          <div class="card-body">
+            <h3>球友点评：好球房的标准，究竟该看什么</h3>
+            <p>社区里关于球房评价标准的讨论持续升温。多数球友认为，台呢平整度与灯光均匀比装修风格更能影响长期练球效果；也有球友补充，计费透明度与休息区舒适度决定了愿不愿意再来第二次。这一讨论已被整理成社区的球房记录模板，新帖可直接套用。</p>
+            <div class="tag-row"><span class="tag">球友点评</span><span class="tag">球房推荐</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问答</span>
+      <h2 class="section-title" id="faqTitle">关于黑8社区的常见问题</h2>
+      <p class="section-sub">下面是新球友最常询问的几个问题，点击即可展开查看。</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">黑8社区是只做线上交流，还是也能线下约球？</button>
+          <div class="faq-a">两者都有。社区以线上发帖和讨论为主，但同城约球与组局是重要模块。球友可以发布时间、地点、玩法和水平要求，其他成员留言确认，线下见面后照常回到社区记录对局与复盘。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我是零基础，会不会在社区里插不上话？</button>
+          <div class="faq-a">不会。社区对新手有专门的入门交流区，内容以姿势、握杆、基础走位为主。许多老球友也会在新手帖下回复，把复杂的技术问题拆成可以马上练习的小步骤。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">球房记录里的信息是否保证完全准确？</button>
+          <div class="faq-a">球房记录由球友根据实际体验发布，属于参考信息。社区鼓励作者写明探访时间与具体台号，也鼓励后来者补充最新情况，避免因台呢更换、价格调整而误导其他球友。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">参加社区里的积分赛需要什么条件？</button>
+          <div class="faq-a">基础前提是完成实名认证，无需额外会费。报名时按自评水平选择组别，组织方会参考过往发帖与对局记录做必要调整，确保组内对抗强度大致相当。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">把你的球房体验和击球心得放进黑8社区</h2>
+          <p>无论是刚打完的一场球，还是反复练习的一个角度，都值得被记录。加入黑8社区，认识同城球友，也让自己的经验帮助下一个站在桌前的人。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="button" id="openModal">填写加入申请</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>黑8社区</h4>
+        <p>黑8社区是一个面向台球爱好者的交流平台，覆盖美式黑八、九球与斯诺克，提供球房推荐、同城约球、技术交流与赛事播报，让每一次上桌都更有意义。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">社区简介</a></li>
+          <li><a href="#rooms">球房地图</a></li>
+          <li><a href="#topics">热门话题</a></li>
+          <li><a href="#news">社区资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#join">加入黑8社区</a></li>
+          <li><a href="#rooms">查找同城球房</a></li>
+          <li><a href="#topics">参与话题讨论</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 黑8社区 · 台球爱好者的日常交流阵地</span>
+      <span>黑8社区关键词：台球俱乐部 · 黑8玩家 · 同城约球</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" id="closeModal" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">加入黑8社区</h3>
+    <p>填写以下信息，社区工作人员会在一个工作日内与你联系。</p>
+    <form id="joinForm">
+      <label class="skip" for="fName">称呼</label>
+      <input type="text" id="fName" placeholder="你的称呼" required>
+      <label class="skip" for="fCity">所在城市</label>
+      <input type="text" id="fCity" placeholder="所在城市，例如：上海" required>
+      <label class="skip" for="fNote">备注</label>
+      <textarea id="fNote" rows="3" placeholder="常打的玩法或想加入的原因"></textarea>
+      <button class="btn btn-primary" type="submit">提交申请</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 球房搜索与标签筛选
+  var searchInput = document.getElementById('roomSearch');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#roomGrid .card');
+  var roomCount = document.getElementById('roomCount');
+  var roomEmpty = document.getElementById('roomEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase() + ' ' + card.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchQ = q === '' || kw.indexOf(q) > -1;
+      var show = matchTag && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    roomCount.textContent = '当前显示 ' + visible + ' 家球房';
+    roomEmpty.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      btn.textContent = '♥ ' + n;
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = window.location.origin + window.location.pathname + window.location.hash;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ toast('链接已复制'); },
+          function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        toast('复制失败，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 加入申请弹窗
+  var modal = document.getElementById('joinModal');
+  var openBtn = document.getElementById('openModal');
+  var closeBtn = document.getElementById('closeModal');
+  var joinForm = document.getElementById('joinForm');
+  openBtn.addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('fName').focus();
+  });
+  closeBtn.addEventListener('click', function(){ modal.classList.remove('show'); });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ modal.classList.remove('show'); }
+  });
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    modal.classList.remove('show');
+    joinForm.reset();
+    toast('申请已提交，感谢加入黑8社区');
+  });
+})();
+</script>
+</body>
+</html>
